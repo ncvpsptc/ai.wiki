@@ -1,0 +1,2 @@
+# Home
+Welcome to the wiki for the NCVPS PTC AI! The AI provides asynchronous tech support and will allow students to get asynchronous support for any courses they are taking by providing information on advanced topics as well as the very basics.
