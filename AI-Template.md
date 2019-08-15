@@ -1,0 +1,2 @@
+# AI Template
+When adding an AI page, it is best to copy the files from the tech-support folder and update the title (in title tag) and header (in first h1 tag). Then, you will need to change the spreadsheet link to use the spreadsheet for the data in the topic.
