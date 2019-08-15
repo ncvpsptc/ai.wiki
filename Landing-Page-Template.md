@@ -1,0 +1,2 @@
+# Landing Page Template
+When creating a landing page, it is best to copy index.html and edit the title and heading as well as the buttons that will be used. With the buttons, add the "disable" property to any buttons that do not have an "onclick" property of `location.assign(/*insert URL here*/);` with the URL being the link to the AI page for the specific topic. Broad topics should have landing pages, but others don't need them. For example, tech support doesn't need a landing page, but math and science do.
